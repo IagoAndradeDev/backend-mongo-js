@@ -39,7 +39,7 @@ backend-template-js-prisma/
 Para utilizar este template em um novo projeto, clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/IagoAndradeDev/backend-mongo-js
 ```
 
 Entre na pasta clonada:
